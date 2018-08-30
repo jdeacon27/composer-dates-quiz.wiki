@@ -1,2 +1,2 @@
 ### Instance variables
-My practice is to use an arbitrary prefix on private instance variables (fields) so that they don't easily clash with parameter names. I've used prepended underscores. I seem to remember that's frowned upon; but maybe that's just C++.
+When there's a lot of getting and setting in a class, my practice is to use an arbitrary prefix on private instance variables (fields) so that they don't easily clash with parameter names. I've used prepended underscores. I seem to remember that's frowned upon; but maybe that's just C++.
