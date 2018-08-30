@@ -1,2 +1,2 @@
 # Welcome to the composer-dates-quiz wiki!
-## [Coding style thoughts](https://github.com/jdeacon27/composer-dates-quiz.wiki.git)
+## [Coding style thoughts](https://github.com/jdeacon27/composer-dates-quiz.wiki.coding-style-thoughts)
